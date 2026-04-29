@@ -1,0 +1,37 @@
+# secrets
+.env
+*.env
+
+# data
+data/
+*.pdf
+*.json
+
+# models / embeddings
+*.pkl
+*.pt
+*.bin
+*.onnx
+vectorstore/
+chroma_db/
+faiss_index/
+
+# python
+__pycache__/
+*.pyc
+
+# environments
+.venv/
+venv/
+
+# temp
+.tmp/
+.cache/
+scratch/
+
+# logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

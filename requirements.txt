@@ -1,0 +1,78 @@
+# Recommended interpreter: Python 3.13
+
+# Core LangChain stack
+langchain==0.2.14
+langchain-core==0.2.33
+langchain-community==0.2.12
+langchain-openai==0.1.22
+
+# LangGraph
+langgraph==0.2.16
+
+# LLM providers
+openai==1.40.3
+tiktoken==0.7.0
+
+# Config / validation
+pydantic==2.8.2
+python-dotenv==1.0.1
+
+# RAG / embeddings
+chromadb==0.5.5
+faiss-cpu==1.8.0.post1
+sentence-transformers==3.0.1
+
+# RAG Framework (LlamaIndex)
+llama-index>=0.11.0
+llama-index-embeddings-huggingface
+llama-index-vector-stores-qdrant
+llama-index-graph-stores-neo4j
+llama-index-postprocessor-flag-embedding-reranker
+
+# Vector DB (Qdrant)
+qdrant-client==1.12.0
+
+# Graph DB (Neo4j)
+neo4j==5.24.0
+
+# Progress bars
+tqdm>=4.66.0
+
+# Tools
+requests==2.32.3
+httpx==0.27.0
+beautifulsoup4==4.12.3
+lxml==5.2.2
+duckduckgo-search==6.2.13
+wikipedia==1.4.0
+arxiv==2.1.3
+
+# Memory / persistence
+redis==5.0.7
+sqlalchemy==2.0.32
+aiosqlite==0.20.0
+
+# API layer
+fastapi==0.112.0
+uvicorn==0.30.6
+streamlit==1.37.1
+
+# Observability
+langsmith==0.1.93
+loguru==0.7.2
+rich==13.7.1
+
+ollama==0.3.3
+transformers>=4.46.0,<5.0.0
+numpy>=1.26.0,<2.0.0
+accelerate>=1.2.1,<2.0.0
+bitsandbytes==0.43.3
+langgraph-checkpoint
+docling==2.69.1
+docling-ibm-models==3.10.3
+marker-pdf==0.2.17
+pdfplumber>=0.10.0
+latex2mathml>=3.0.0
+opencv-python==4.9.0.80
+pillow>=10.0.0
+litellm
